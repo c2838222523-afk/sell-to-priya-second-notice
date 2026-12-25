@@ -6,7 +6,7 @@ ENTRY = "To Priya, who runs an online soap shop, alone. From Second Notice, $4 p
 
 def main() -> None:
     assert ENTRY.strip() == ENTRY and ENTRY
-    assert 1 <= len(ENTRY) + 1 <= 1000, len(ENTRY)
+    assert 1 <= len(ENTRY) + 1 <= 1000, len(ENTRY)  # +1 for trailing newline, gate counts it
     assert 'Priya, 84 out of 100, sold' in ENTRY
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
